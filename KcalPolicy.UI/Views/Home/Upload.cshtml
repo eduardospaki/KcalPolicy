@@ -1,0 +1,13 @@
+﻿@model KcalJsonResult
+@{
+    ViewData["Title"] = "Resultado da Análise";
+}
+<h1>@ViewData["Title"]</h1>
+
+<pre>
+    @Model.Json
+</pre>
+
+<div class="m-3">
+    <a href="/" class="btn btn-outline-primary" >Voltar</a>
+</div>

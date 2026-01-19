@@ -1,0 +1,17 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1>Nos envie uma foto de sua comida</h1>
+
+    <form action="/Home/Upload" method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+            <input type="file" name="picture" id="picture" accept="image/*" class="form-control" />
+        </div>
+        <div>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+        </div>
+    </form>
+
+</div>

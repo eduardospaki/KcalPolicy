@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="KcalPolicy.AI/KcalPolicy.AI.csproj" />
+  <Project Path="KcalPolicy.UI/KcalPolicy.UI.csproj" />
+</Solution>
